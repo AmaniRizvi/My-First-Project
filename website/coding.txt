@@ -1,0 +1,31 @@
+<DOCTYPE html>
+<head>
+    <title> AGRI WORLD </title>
+</head>
+<style>
+    h1{font-size: 50px;
+   text-align: center;}
+    p{font-size: 20px;
+    text-align: center;
+    line-height: 30px;}
+
+</style>
+<body>
+     <div style="text-align: center;"><img src="logo2.jpg"></div>
+     <div style="text-align: center;">
+    <a style="padding-right:20px;"href="#">HOME</a>
+    <a style="padding-right:20px;"href="#">ABOUT US</a>
+    <a style="padding-right:20px; "href="#">EVOLUTIONS</a>
+    <a style="padding-right:20px;"href="#">BLOG</a>
+     </div>
+
+    <h1><S></S> EVOLUTION AND THE FUTURE<br> TECHNOLOGY IN AGRICULTURE </h1>
+    <p> Agriculture develpment is one of the most powerful tools to end extreme poverty.<br>boost shared prosperity and feed a
+         projected 10 billion people over the world.<br>Growth in the agriculture sector is two to four times more effective in
+          raising incomes among the poorest compared to other sectors.</p>
+          <hr>
+          <img src="agri 11.jpg">
+          <img src="agri15.jpg">
+          <img src="agri12.jpg">
+
+</body>
